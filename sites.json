@@ -11,6 +11,28 @@
   "pushed": ""
  },
  {
+  "repo": "market-terminal",
+  "url": "https://piyaster11.github.io/market-terminal/",
+  "title": "MARKET TERMINAL",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "thumb": "",
+  "pushed": "2026-11-30T04:12:11Z"
+ },
+ {
+  "repo": "malee-social-ideas",
+  "url": "https://piyaster11.github.io/malee-social-ideas/",
+  "title": "Malee Social Ideas",
+  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
+  "cat": "Business",
+  "emoji": "💬",
+  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
+  "thumb": "",
+  "pushed": "2026-11-30T03:51:33Z"
+ },
+ {
   "repo": "piyaster-market-dashboard",
   "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
   "title": "Piyaster 99/99 Market Update",
@@ -19,7 +41,18 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-11-29T02:12:45Z"
+  "pushed": "2026-11-30T01:58:52Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-11-30T00:37:35Z"
  },
  {
   "repo": "piyaster-flix",
@@ -30,7 +63,7 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-11-28T23:42:06Z"
+  "pushed": "2026-11-30T00:19:42Z"
  },
  {
   "repo": "thaicreditradar",
@@ -41,7 +74,7 @@
   "emoji": "🌐",
   "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
   "thumb": "",
-  "pushed": "2026-11-28T07:37:56Z"
+  "pushed": "2026-11-29T07:12:51Z"
  },
  {
   "repo": "aicontainment",
@@ -52,7 +85,7 @@
   "emoji": "🌐",
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
-  "pushed": "2026-11-28T07:04:12Z"
+  "pushed": "2026-11-29T06:35:55Z"
  },
  {
   "repo": "ww3watch",
@@ -63,7 +96,7 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-11-28T05:56:14Z"
+  "pushed": "2026-11-29T05:08:09Z"
  },
  {
   "repo": "nvda-erection-index",
@@ -75,17 +108,6 @@
   "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
   "thumb": "",
   "pushed": "2026-11-28T03:35:55Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-11-27T00:43:06Z"
  },
  {
   "repo": "malee-distributor-match",
@@ -218,17 +240,6 @@
   "desc": "TCG Pulse: interest, sentiment, and a Fear & Greed index for Pokémon, One Piece, MTG, Lorcana, and Yu-Gi-Oh!",
   "thumb": "",
   "pushed": "2026-11-15T12:23:29Z"
- },
- {
-  "repo": "malee-social-ideas",
-  "url": "https://piyaster11.github.io/malee-social-ideas/",
-  "title": "Malee Social Ideas",
-  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
-  "cat": "Business",
-  "emoji": "💬",
-  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
-  "thumb": "",
-  "pushed": "2026-11-14T03:33:41Z"
  },
  {
   "repo": "thailand-ufo-files",
