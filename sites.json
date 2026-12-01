@@ -11,6 +11,17 @@
   "pushed": ""
  },
  {
+  "repo": "nvda-erection-index",
+  "url": "https://piyaster11.github.io/nvda-erection-index/",
+  "title": "NVIDIA Erection Index",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "thumb": "",
+  "pushed": "2026-12-01T10:15:51Z"
+ },
+ {
   "repo": "market-terminal",
   "url": "https://piyaster11.github.io/market-terminal/",
   "title": "MARKET TERMINAL",
@@ -19,40 +30,7 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-11-30T04:12:11Z"
- },
- {
-  "repo": "malee-social-ideas",
-  "url": "https://piyaster11.github.io/malee-social-ideas/",
-  "title": "Malee Social Ideas",
-  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
-  "cat": "Business",
-  "emoji": "💬",
-  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
-  "thumb": "",
-  "pushed": "2026-11-30T03:51:33Z"
- },
- {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-11-30T01:58:52Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-11-30T00:37:35Z"
+  "pushed": "2026-12-01T06:47:53Z"
  },
  {
   "repo": "piyaster-flix",
@@ -63,7 +41,51 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-11-30T00:19:42Z"
+  "pushed": "2026-12-01T05:48:39Z"
+ },
+ {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-01T02:26:37Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-01T00:41:34Z"
+ },
+ {
+  "repo": "thailand-gas-station-site-finder",
+  "url": "https://piyaster11.github.io/thailand-gas-station-site-finder/",
+  "title": "Thailand Gas Station Site Finder",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Site-selection tool for land in Thailand suitable for a high-traffic gas/service station.",
+  "thumb": "",
+  "pushed": "2026-11-30T10:58:16Z"
+ },
+ {
+  "repo": "malee-social-ideas",
+  "url": "https://piyaster11.github.io/malee-social-ideas/",
+  "title": "Malee Social Ideas",
+  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
+  "cat": "Business",
+  "emoji": "💬",
+  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
+  "thumb": "",
+  "pushed": "2026-11-30T09:45:19Z"
  },
  {
   "repo": "thaicreditradar",
@@ -74,7 +96,7 @@
   "emoji": "🌐",
   "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
   "thumb": "",
-  "pushed": "2026-11-29T07:12:51Z"
+  "pushed": "2026-11-30T08:01:37Z"
  },
  {
   "repo": "aicontainment",
@@ -85,7 +107,7 @@
   "emoji": "🌐",
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
-  "pushed": "2026-11-29T06:35:55Z"
+  "pushed": "2026-11-30T07:17:03Z"
  },
  {
   "repo": "ww3watch",
@@ -96,18 +118,7 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-11-29T05:08:09Z"
- },
- {
-  "repo": "nvda-erection-index",
-  "url": "https://piyaster11.github.io/nvda-erection-index/",
-  "title": "NVIDIA Erection Index",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
-  "thumb": "",
-  "pushed": "2026-11-28T03:35:55Z"
+  "pushed": "2026-11-30T05:46:38Z"
  },
  {
   "repo": "malee-distributor-match",
@@ -141,17 +152,6 @@
   "desc": "Unofficial public-source new-product and market insights, with planning tools labeled as samples",
   "thumb": "",
   "pushed": "2026-11-24T04:04:16Z"
- },
- {
-  "repo": "thailand-gas-station-site-finder",
-  "url": "https://piyaster11.github.io/thailand-gas-station-site-finder/",
-  "title": "Thailand Gas Station Site Finder",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Site-selection tool for land in Thailand suitable for a high-traffic gas/service station.",
-  "thumb": "",
-  "pushed": "2026-11-23T10:16:51Z"
  },
  {
   "repo": "malee-cmg-workflow",
