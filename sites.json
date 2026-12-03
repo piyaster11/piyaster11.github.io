@@ -11,17 +11,6 @@
   "pushed": ""
  },
  {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-02T17:32:07Z"
- },
- {
   "repo": "nvda-erection-index",
   "url": "https://piyaster11.github.io/nvda-erection-index/",
   "title": "NVIDIA Erection Index",
@@ -30,7 +19,18 @@
   "emoji": "🌐",
   "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
   "thumb": "",
-  "pushed": "2026-12-02T17:05:10Z"
+  "pushed": "2026-12-03T21:13:52Z"
+ },
+ {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-03T19:35:59Z"
  },
  {
   "repo": "market-terminal",
@@ -41,7 +41,7 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-02T15:41:31Z"
+  "pushed": "2026-12-03T17:47:39Z"
  },
  {
   "repo": "malee-commodity-watch",
@@ -52,7 +52,7 @@
   "emoji": "🌐",
   "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
   "thumb": "",
-  "pushed": "2026-12-02T05:08:27Z"
+  "pushed": "2026-12-03T04:32:37Z"
  },
  {
   "repo": "piyaster-flix",
@@ -63,7 +63,7 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-02T02:37:12Z"
+  "pushed": "2026-12-03T02:22:12Z"
  },
  {
   "repo": "thaicreditbrief",
@@ -74,7 +74,7 @@
   "emoji": "🌐",
   "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
   "thumb": "",
-  "pushed": "2026-12-02T00:40:17Z"
+  "pushed": "2026-12-03T00:38:25Z"
  },
  {
   "repo": "thaicreditradar",
@@ -85,7 +85,7 @@
   "emoji": "🌐",
   "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
   "thumb": "",
-  "pushed": "2026-12-01T15:56:55Z"
+  "pushed": "2026-12-02T21:26:46Z"
  },
  {
   "repo": "aicontainment",
@@ -96,7 +96,7 @@
   "emoji": "🌐",
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
-  "pushed": "2026-12-01T15:12:50Z"
+  "pushed": "2026-12-02T20:55:02Z"
  },
  {
   "repo": "ww3watch",
@@ -107,7 +107,7 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-01T13:48:32Z"
+  "pushed": "2026-12-02T19:45:37Z"
  },
  {
   "repo": "thailand-gas-station-site-finder",
