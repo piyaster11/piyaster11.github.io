@@ -11,17 +11,6 @@
   "pushed": ""
  },
  {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-04T10:18:42Z"
- },
- {
   "repo": "market-terminal",
   "url": "https://piyaster11.github.io/market-terminal/",
   "title": "MARKET TERMINAL",
@@ -30,7 +19,40 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-04T10:10:47Z"
+  "pushed": "2026-12-05T03:37:47Z"
+ },
+ {
+  "repo": "nvda-erection-index",
+  "url": "https://piyaster11.github.io/nvda-erection-index/",
+  "title": "NVIDIA Erection Index",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "thumb": "",
+  "pushed": "2026-12-05T03:10:54Z"
+ },
+ {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-05T02:30:02Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-05T01:27:02Z"
  },
  {
   "repo": "piyaster-flix",
@@ -41,7 +63,18 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-04T04:20:07Z"
+  "pushed": "2026-12-04T22:31:34Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-04T12:33:50Z"
  },
  {
   "repo": "hello-doctor",
@@ -53,17 +86,6 @@
   "desc": "Hello Doctor! clinic website mock-up",
   "thumb": "",
   "pushed": "2026-12-04T02:34:23Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-04T00:59:29Z"
  },
  {
   "repo": "thaicreditbrief",
@@ -86,28 +108,6 @@
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
   "pushed": "2026-12-04T00:33:20Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-03T23:19:58Z"
- },
- {
-  "repo": "nvda-erection-index",
-  "url": "https://piyaster11.github.io/nvda-erection-index/",
-  "title": "NVIDIA Erection Index",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
-  "thumb": "",
-  "pushed": "2026-12-03T21:13:52Z"
  },
  {
   "repo": "malee-commodity-watch",
