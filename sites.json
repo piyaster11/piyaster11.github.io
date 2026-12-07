@@ -19,7 +19,7 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-06T02:52:43Z"
+  "pushed": "2026-12-07T03:05:22Z"
  },
  {
   "repo": "piyaster-market-dashboard",
@@ -30,7 +30,29 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-06T02:24:52Z"
+  "pushed": "2026-12-07T02:38:11Z"
+ },
+ {
+  "repo": "malee-social-ideas",
+  "url": "https://piyaster11.github.io/malee-social-ideas/",
+  "title": "Malee Social Ideas",
+  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
+  "cat": "Business",
+  "emoji": "💬",
+  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
+  "thumb": "",
+  "pushed": "2026-12-07T01:37:16Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-07T00:40:32Z"
  },
  {
   "repo": "piyaster-flix",
@@ -41,7 +63,18 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-06T00:08:12Z"
+  "pushed": "2026-12-07T00:16:17Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-06T07:20:41Z"
  },
  {
   "repo": "aicontainment",
@@ -52,7 +85,7 @@
   "emoji": "🌐",
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
-  "pushed": "2026-12-05T06:55:01Z"
+  "pushed": "2026-12-06T06:43:39Z"
  },
  {
   "repo": "ww3watch",
@@ -63,7 +96,7 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-05T05:42:09Z"
+  "pushed": "2026-12-06T05:25:56Z"
  },
  {
   "repo": "nvda-erection-index",
@@ -77,17 +110,6 @@
   "pushed": "2026-12-05T03:10:54Z"
  },
  {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-05T01:27:02Z"
- },
- {
   "repo": "hello-doctor",
   "url": "https://piyaster11.github.io/hello-doctor/",
   "title": "Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak",
@@ -97,17 +119,6 @@
   "desc": "Hello Doctor! clinic website mock-up",
   "thumb": "",
   "pushed": "2026-12-04T02:34:23Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-12-04T00:44:17Z"
  },
  {
   "repo": "malee-commodity-watch",
@@ -130,17 +141,6 @@
   "desc": "Site-selection tool for land in Thailand suitable for a high-traffic gas/service station.",
   "thumb": "",
   "pushed": "2026-11-30T10:58:16Z"
- },
- {
-  "repo": "malee-social-ideas",
-  "url": "https://piyaster11.github.io/malee-social-ideas/",
-  "title": "Malee Social Ideas",
-  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
-  "cat": "Business",
-  "emoji": "💬",
-  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
-  "thumb": "",
-  "pushed": "2026-11-30T09:45:19Z"
  },
  {
   "repo": "malee-distributor-match",
