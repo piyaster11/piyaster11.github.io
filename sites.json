@@ -11,15 +11,26 @@
   "pushed": ""
  },
  {
-  "repo": "nvda-erection-index",
-  "url": "https://piyaster11.github.io/nvda-erection-index/",
-  "title": "NVIDIA Erection Index",
+  "repo": "malee-romania-importers",
+  "url": "https://piyaster11.github.io/malee-romania-importers/",
+  "title": "Romania Food Importers &amp; Distributors — Malee Group (mock-up)",
   "th": "",
   "cat": "Other",
   "emoji": "🌐",
-  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "desc": "Malee Romania food importers & distributors: map and directory of FMCG, beverage and Asian/ethnic partners (public 2025 accounts)",
   "thumb": "",
-  "pushed": "2026-12-08T07:19:09Z"
+  "pushed": "2026-12-09T07:38:43Z"
+ },
+ {
+  "repo": "malee-kazakhstan-importers",
+  "url": "https://piyaster11.github.io/malee-kazakhstan-importers/",
+  "title": "Kazakhstan Food Importers &amp; Distributors — Malee Group (mock-up)",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee mock-up: map and directory of Kazakhstan food importers and distributors (public sources)",
+  "thumb": "",
+  "pushed": "2026-12-09T07:38:41Z"
  },
  {
   "repo": "market-terminal",
@@ -30,7 +41,29 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-08T04:47:47Z"
+  "pushed": "2026-12-09T07:08:16Z"
+ },
+ {
+  "repo": "nvda-erection-index",
+  "url": "https://piyaster11.github.io/nvda-erection-index/",
+  "title": "NVIDIA Erection Index",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "thumb": "",
+  "pushed": "2026-12-09T06:14:27Z"
+ },
+ {
+  "repo": "hello-doctor",
+  "url": "https://piyaster11.github.io/hello-doctor/",
+  "title": "Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Hello Doctor! clinic website mock-up",
+  "thumb": "",
+  "pushed": "2026-12-09T04:36:16Z"
  },
  {
   "repo": "piyaster-market-dashboard",
@@ -41,7 +74,7 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-08T03:36:41Z"
+  "pushed": "2026-12-09T01:54:54Z"
  },
  {
   "repo": "thaicreditbrief",
@@ -52,7 +85,7 @@
   "emoji": "🌐",
   "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
   "thumb": "",
-  "pushed": "2026-12-08T00:49:54Z"
+  "pushed": "2026-12-09T00:44:07Z"
  },
  {
   "repo": "piyaster-flix",
@@ -63,7 +96,40 @@
   "emoji": "⚽",
   "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
   "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-07T22:55:15Z"
+  "pushed": "2026-12-08T23:35:27Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-08T10:50:46Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-08T10:27:10Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-08T09:29:12Z"
  },
  {
   "repo": "thailand-gas-station-site-finder",
@@ -77,39 +143,6 @@
   "pushed": "2026-12-07T10:56:24Z"
  },
  {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-07T07:55:01Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-07T07:14:10Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-07T05:47:41Z"
- },
- {
   "repo": "malee-social-ideas",
   "url": "https://piyaster11.github.io/malee-social-ideas/",
   "title": "Malee Social Ideas",
@@ -119,17 +152,6 @@
   "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
   "thumb": "",
   "pushed": "2026-12-07T01:37:16Z"
- },
- {
-  "repo": "hello-doctor",
-  "url": "https://piyaster11.github.io/hello-doctor/",
-  "title": "Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Hello Doctor! clinic website mock-up",
-  "thumb": "",
-  "pushed": "2026-12-04T02:34:23Z"
  },
  {
   "repo": "malee-commodity-watch",
@@ -218,17 +240,6 @@
   "desc": "Malee Social Listening Dashboard mock-up (public mentions, traceable sources)",
   "thumb": "",
   "pushed": "2026-11-19T07:34:56Z"
- },
- {
-  "repo": "malee-romania-importers",
-  "url": "https://piyaster11.github.io/malee-romania-importers/",
-  "title": "Romania Food Importers &amp; Distributors — Malee Group (mock-up)",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee Romania food importers & distributors: map and directory of FMCG, beverage and Asian/ethnic partners (public 2025 accounts)",
-  "thumb": "",
-  "pushed": "2026-11-17T08:23:58Z"
  },
  {
   "repo": "malee-tourist-insights",
