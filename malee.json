@@ -1,6 +1,6 @@
 {
  "note": "Personal work list for malee.html. Add a verified public https page under tools, or a Grok Bot name under bots. Do not add in-app links, unverified bot websites, or private upload URLs.",
- "updated": "19 Nov 2026",
+ "updated": "9 Dec 2026",
  "tools": [
   {
    "section": "New products",
@@ -105,6 +105,18 @@
    "href": "https://piyaster11.github.io/malee-romania-importers/",
    "action": "Open Romania map",
    "source": "https://github.com/piyaster11/malee-romania-importers",
+   "sourceLabel": "GitHub source"
+  },
+  {
+   "section": "Sales / Export",
+   "sectionTh": "ขายและส่งออก",
+   "kicker": "Dashboard",
+   "title": "Kazakhstan Food Importers & Distributors",
+   "th": "ผู้นำเข้าและผู้จัดจำหน่ายอาหารในคาซัคสถาน",
+   "desc": "Map and directory of Kazakh FMCG distributors, beverage and Thai/Asian-food importers, retail chains and juice makers, with a source link on every figure. Built for Malee.",
+   "href": "https://piyaster11.github.io/malee-kazakhstan-importers/",
+   "action": "Open Kazakhstan map",
+   "source": "https://github.com/piyaster11/malee-kazakhstan-importers",
    "sourceLabel": "GitHub source"
   },
   {
