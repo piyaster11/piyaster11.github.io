@@ -92,5 +92,12 @@
   "cat": "Business",
   "emoji": "💬",
   "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking"
+ },
+ "thai-brand-trend-watch": {
+  "title": "Thai Brand Trend Watch",
+  "th": "เฝ้าดูเทรนด์โซเชียลของแบรนด์ไทย",
+  "cat": "Business",
+  "emoji": "📈",
+  "desc": "Last 30 days of trend-riding social posts from 13 Thai brands, ranked and tagged, for Malee marketing"
  }
 }

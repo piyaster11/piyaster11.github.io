@@ -1,6 +1,6 @@
 {
  "note": "Personal work list for malee.html. Add a verified public https page under tools, or a Grok Bot name under bots. Do not add in-app links, unverified bot websites, or private upload URLs.",
- "updated": "9 Dec 2026",
+ "updated": "10 Dec 2026",
  "tools": [
   {
    "section": "New products",
@@ -93,6 +93,18 @@
    "href": "https://piyaster11.github.io/malee-social-listening/",
    "action": "Open social listening",
    "source": "https://github.com/piyaster11/malee-social-listening",
+   "sourceLabel": "GitHub source"
+  },
+  {
+   "section": "Marketing",
+   "sectionTh": "การตลาด",
+   "kicker": "Dashboard",
+   "title": "Thai Brand Trend Watch",
+   "th": "เฝ้าดูโพสต์ตามเทรนด์ของแบรนด์ไทย",
+   "desc": "Last 30 days of public posts from 13 Thai brands (KFC, Bonchon, 7-Eleven, McDonald's, IKEA and more) tagged by the trend they ride, ranked by engagement, with a Replicate with Grok Bot button. Real public data; gaps marked.",
+   "href": "https://piyaster11.github.io/thai-brand-trend-watch/",
+   "action": "Open trend watch",
+   "source": "https://github.com/piyaster11/thai-brand-trend-watch",
    "sourceLabel": "GitHub source"
   },
   {
