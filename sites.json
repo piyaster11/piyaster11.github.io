@@ -11,28 +11,6 @@
   "pushed": ""
  },
  {
-  "repo": "malee-romania-importers",
-  "url": "https://piyaster11.github.io/malee-romania-importers/",
-  "title": "Romania Food Importers &amp; Distributors — Malee Group (mock-up)",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee Romania food importers & distributors: map and directory of FMCG, beverage and Asian/ethnic partners (public 2025 accounts)",
-  "thumb": "",
-  "pushed": "2026-12-09T07:38:43Z"
- },
- {
-  "repo": "malee-kazakhstan-importers",
-  "url": "https://piyaster11.github.io/malee-kazakhstan-importers/",
-  "title": "Kazakhstan Food Importers &amp; Distributors — Malee Group (mock-up)",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee mock-up: map and directory of Kazakhstan food importers and distributors (public sources)",
-  "thumb": "",
-  "pushed": "2026-12-09T07:38:41Z"
- },
- {
   "repo": "market-terminal",
   "url": "https://piyaster11.github.io/market-terminal/",
   "title": "MARKET TERMINAL",
@@ -41,7 +19,7 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-09T07:08:16Z"
+  "pushed": "2026-12-10T10:49:35Z"
  },
  {
   "repo": "nvda-erection-index",
@@ -52,7 +30,117 @@
   "emoji": "🌐",
   "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
   "thumb": "",
-  "pushed": "2026-12-09T06:14:27Z"
+  "pushed": "2026-12-10T10:01:57Z"
+ },
+ {
+  "repo": "thai-brand-trend-watch",
+  "url": "https://piyaster11.github.io/thai-brand-trend-watch/",
+  "title": "Thai Brand Trend Watch",
+  "th": "เฝ้าดูเทรนด์โซเชียลของแบรนด์ไทย",
+  "cat": "Business",
+  "emoji": "📈",
+  "desc": "Last 30 days of trend-riding social posts from 13 Thai brands, ranked and tagged, for Malee marketing",
+  "thumb": "",
+  "pushed": "2026-12-10T07:49:24Z"
+ },
+ {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-10T05:46:48Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-10T03:33:14Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-10T03:05:52Z"
+ },
+ {
+  "repo": "malee-romania-importers",
+  "url": "https://piyaster11.github.io/malee-romania-importers/",
+  "title": "Romania Food Importers &amp; Distributors — Malee Group (mock-up)",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee Romania food importers & distributors: map and directory of FMCG, beverage and Asian/ethnic partners (public 2025 accounts)",
+  "thumb": "",
+  "pushed": "2026-12-10T03:03:16Z"
+ },
+ {
+  "repo": "malee-kazakhstan-importers",
+  "url": "https://piyaster11.github.io/malee-kazakhstan-importers/",
+  "title": "Kazakhstan Food Importers &amp; Distributors — Malee Group (mock-up)",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee mock-up: map and directory of Kazakhstan food importers and distributors (public sources)",
+  "thumb": "",
+  "pushed": "2026-12-10T03:03:11Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-10T00:40:45Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-09T11:07:57Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-09T10:34:01Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-09T09:07:54Z"
  },
  {
   "repo": "hello-doctor",
@@ -64,72 +152,6 @@
   "desc": "Hello Doctor! clinic website mock-up",
   "thumb": "",
   "pushed": "2026-12-09T04:36:16Z"
- },
- {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-09T01:54:54Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-12-09T00:44:07Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-08T23:35:27Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-08T10:50:46Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-08T10:27:10Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-08T09:29:12Z"
  },
  {
   "repo": "thailand-gas-station-site-finder",
