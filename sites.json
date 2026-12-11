@@ -11,15 +11,15 @@
   "pushed": ""
  },
  {
-  "repo": "market-terminal",
-  "url": "https://piyaster11.github.io/market-terminal/",
-  "title": "MARKET TERMINAL",
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
   "th": "",
   "cat": "Other",
   "emoji": "🌐",
-  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "desc": "",
   "thumb": "",
-  "pushed": "2026-12-10T10:49:35Z"
+  "pushed": "2026-12-11T12:06:22Z"
  },
  {
   "repo": "nvda-erection-index",
@@ -30,7 +30,73 @@
   "emoji": "🌐",
   "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
   "thumb": "",
-  "pushed": "2026-12-10T10:01:57Z"
+  "pushed": "2026-12-11T11:13:07Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-11T09:18:05Z"
+ },
+ {
+  "repo": "market-terminal",
+  "url": "https://piyaster11.github.io/market-terminal/",
+  "title": "MARKET TERMINAL",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "thumb": "",
+  "pushed": "2026-12-11T06:24:19Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-11T03:43:27Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-10T14:19:19Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-10T13:51:39Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-10T12:36:01Z"
  },
  {
   "repo": "thai-brand-trend-watch",
@@ -42,39 +108,6 @@
   "desc": "Last 30 days of trend-riding social posts from 13 Thai brands, ranked and tagged, for Malee marketing",
   "thumb": "",
   "pushed": "2026-12-10T07:49:24Z"
- },
- {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-10T05:46:48Z"
- },
- {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-10T03:33:14Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-10T03:05:52Z"
  },
  {
   "repo": "malee-romania-importers",
@@ -108,39 +141,6 @@
   "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
   "thumb": "",
   "pushed": "2026-12-10T00:40:45Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-09T11:07:57Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-09T10:34:01Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-09T09:07:54Z"
  },
  {
   "repo": "hello-doctor",
