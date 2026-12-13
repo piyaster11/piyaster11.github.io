@@ -11,15 +11,26 @@
   "pushed": ""
  },
  {
-  "repo": "nvda-erection-index",
-  "url": "https://piyaster11.github.io/nvda-erection-index/",
-  "title": "NVIDIA Erection Index",
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
   "th": "",
   "cat": "Other",
   "emoji": "🌐",
-  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "desc": "",
   "thumb": "",
-  "pushed": "2026-12-12T11:34:03Z"
+  "pushed": "2026-12-13T10:02:01Z"
+ },
+ {
+  "repo": "malee-fruit-juice-designmd",
+  "url": "https://piyaster11.github.io/malee-fruit-juice-designmd/",
+  "title": "Malee Fruit Juices — DESIGN.md Mockup",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee Fruit Juices showcase mockup built from a DESIGN.md design system (official malee.co.th data)",
+  "thumb": "",
+  "pushed": "2026-12-13T08:38:54Z"
  },
  {
   "repo": "market-terminal",
@@ -30,40 +41,7 @@
   "emoji": "🌐",
   "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
   "thumb": "",
-  "pushed": "2026-12-12T11:31:51Z"
- },
- {
-  "repo": "thaifunds-terminal",
-  "url": "https://piyaster11.github.io/thaifunds-terminal/",
-  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
-  "thumb": "",
-  "pushed": "2026-12-12T10:33:29Z"
- },
- {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-12T05:56:31Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-12T05:54:11Z"
+  "pushed": "2026-12-13T06:31:12Z"
  },
  {
   "repo": "thailand-pm25-watch",
@@ -74,7 +52,51 @@
   "emoji": "🌐",
   "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
   "thumb": "",
-  "pushed": "2026-12-12T03:35:13Z"
+  "pushed": "2026-12-13T02:10:17Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-12T22:14:33Z"
+ },
+ {
+  "repo": "malee-product-showcase",
+  "url": "https://piyaster11.github.io/malee-product-showcase/",
+  "title": "Malee Coconut Water — Product Showcase Mockup",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Concept mockup: Malee Coconut Water 3D pop-art product showcase (official malee.co.th data)",
+  "thumb": "",
+  "pushed": "2026-12-12T21:56:16Z"
+ },
+ {
+  "repo": "malee-coco-showcase",
+  "url": "https://piyaster11.github.io/malee-coco-showcase/",
+  "title": "Malee Coco! — Build your tasting box",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Concept mock: Malee Coco product showcase with C++-rendered 3D layers",
+  "thumb": "",
+  "pushed": "2026-12-12T20:56:28Z"
+ },
+ {
+  "repo": "thaifunds-terminal",
+  "url": "https://piyaster11.github.io/thaifunds-terminal/",
+  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
+  "thumb": "",
+  "pushed": "2026-12-12T15:24:06Z"
  },
  {
   "repo": "thaicreditradar",
@@ -85,7 +107,7 @@
   "emoji": "🌐",
   "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
   "thumb": "",
-  "pushed": "2026-12-11T14:56:20Z"
+  "pushed": "2026-12-12T14:42:58Z"
  },
  {
   "repo": "aicontainment",
@@ -96,7 +118,7 @@
   "emoji": "🌐",
   "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
   "thumb": "",
-  "pushed": "2026-12-11T14:23:02Z"
+  "pushed": "2026-12-12T14:14:40Z"
  },
  {
   "repo": "ww3watch",
@@ -107,7 +129,18 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-11T13:17:02Z"
+  "pushed": "2026-12-12T13:23:06Z"
+ },
+ {
+  "repo": "nvda-erection-index",
+  "url": "https://piyaster11.github.io/nvda-erection-index/",
+  "title": "NVIDIA Erection Index",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "thumb": "",
+  "pushed": "2026-12-12T11:34:03Z"
  },
  {
   "repo": "thai-brand-trend-watch",
