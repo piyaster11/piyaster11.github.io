@@ -132,6 +132,18 @@
    "sourceLabel": "GitHub source"
   },
   {
+   "section": "Marketing",
+   "sectionTh": "การตลาด",
+   "kicker": "Tool",
+   "title": "Malee Research Request",
+   "th": "แบบฟอร์มขอวิจัยตลาด Malee",
+   "desc": "Intake form for market research papers: pick countries, categories and scope (size, growth, distributors, competitors, pricing and more), add the business question, and submit for a ticket number. The request is emailed for vetting by Super Researcher, and the finished research is cross-checked before the final PDF.",
+   "href": "https://piyaster11.github.io/malee-video-brief-builder/research.html",
+   "action": "Open research request",
+   "source": "https://github.com/piyaster11/malee-video-brief-builder",
+   "sourceLabel": "GitHub source"
+  },
+  {
    "section": "Sales / Export",
    "sectionTh": "ขายและส่งออก",
    "kicker": "Dashboard",
