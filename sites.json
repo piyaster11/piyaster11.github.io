@@ -11,6 +11,50 @@
   "pushed": ""
  },
  {
+  "repo": "market-terminal",
+  "url": "https://piyaster11.github.io/market-terminal/",
+  "title": "MARKET TERMINAL",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "thumb": "",
+  "pushed": "2026-12-14T08:17:05Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-14T05:41:49Z"
+ },
+ {
+  "repo": "malee-video-brief-builder",
+  "url": "https://piyaster11.github.io/malee-video-brief-builder/",
+  "title": "Malee HyperFrames Video Brief Builder",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee HyperFrames Video Brief Builder: form to prompt for 3.Marketing-Image Gen",
+  "thumb": "",
+  "pushed": "2026-12-14T03:10:08Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-14T02:05:38Z"
+ },
+ {
   "repo": "piyaster-market-dashboard",
   "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
   "title": "Piyaster 99/99 Market Update",
@@ -19,7 +63,84 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-13T10:02:01Z"
+  "pushed": "2026-12-14T01:59:22Z"
+ },
+ {
+  "repo": "malee-social-ideas",
+  "url": "https://piyaster11.github.io/malee-social-ideas/",
+  "title": "Malee Social Ideas",
+  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
+  "cat": "Business",
+  "emoji": "💬",
+  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
+  "thumb": "",
+  "pushed": "2026-12-14T01:35:28Z"
+ },
+ {
+  "repo": "malee-product-showcase",
+  "url": "https://piyaster11.github.io/malee-product-showcase/",
+  "title": "Malee Coconut Water — Product Showcase Mockup",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Concept mockup: Malee Coconut Water 3D pop-art product showcase (official malee.co.th data)",
+  "thumb": "",
+  "pushed": "2026-12-14T01:33:07Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-14T00:42:14Z"
+ },
+ {
+  "repo": "thaifunds-terminal",
+  "url": "https://piyaster11.github.io/thaifunds-terminal/",
+  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
+  "thumb": "",
+  "pushed": "2026-12-13T13:52:51Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-13T13:15:34Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-13T12:37:06Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-13T11:17:42Z"
  },
  {
   "repo": "malee-fruit-juice-designmd",
@@ -33,50 +154,6 @@
   "pushed": "2026-12-13T08:38:54Z"
  },
  {
-  "repo": "market-terminal",
-  "url": "https://piyaster11.github.io/market-terminal/",
-  "title": "MARKET TERMINAL",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
-  "thumb": "",
-  "pushed": "2026-12-13T06:31:12Z"
- },
- {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-13T02:10:17Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-12T22:14:33Z"
- },
- {
-  "repo": "malee-product-showcase",
-  "url": "https://piyaster11.github.io/malee-product-showcase/",
-  "title": "Malee Coconut Water — Product Showcase Mockup",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Concept mockup: Malee Coconut Water 3D pop-art product showcase (official malee.co.th data)",
-  "thumb": "",
-  "pushed": "2026-12-12T21:56:16Z"
- },
- {
   "repo": "malee-coco-showcase",
   "url": "https://piyaster11.github.io/malee-coco-showcase/",
   "title": "Malee Coco! — Build your tasting box",
@@ -86,50 +163,6 @@
   "desc": "Concept mock: Malee Coco product showcase with C++-rendered 3D layers",
   "thumb": "",
   "pushed": "2026-12-12T20:56:28Z"
- },
- {
-  "repo": "thaifunds-terminal",
-  "url": "https://piyaster11.github.io/thaifunds-terminal/",
-  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
-  "thumb": "",
-  "pushed": "2026-12-12T15:24:06Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-12T14:42:58Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-12T14:14:40Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-12T13:23:06Z"
  },
  {
   "repo": "nvda-erection-index",
@@ -176,17 +209,6 @@
   "pushed": "2026-12-10T03:03:11Z"
  },
  {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-12-10T00:40:45Z"
- },
- {
   "repo": "hello-doctor",
   "url": "https://piyaster11.github.io/hello-doctor/",
   "title": "Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak",
@@ -207,17 +229,6 @@
   "desc": "Site-selection tool for land in Thailand suitable for a high-traffic gas/service station.",
   "thumb": "",
   "pushed": "2026-12-07T10:56:24Z"
- },
- {
-  "repo": "malee-social-ideas",
-  "url": "https://piyaster11.github.io/malee-social-ideas/",
-  "title": "Malee Social Ideas",
-  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
-  "cat": "Business",
-  "emoji": "💬",
-  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
-  "thumb": "",
-  "pushed": "2026-12-07T01:37:16Z"
  },
  {
   "repo": "malee-commodity-watch",
