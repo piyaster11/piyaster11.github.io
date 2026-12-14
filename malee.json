@@ -1,6 +1,6 @@
 {
  "note": "Personal work list for malee.html. Add a verified public https page under tools, or a Grok Bot name under bots. Do not add in-app links, unverified bot websites, or private upload URLs.",
- "updated": "10 Dec 2026",
+ "updated": "14 Dec 2026",
  "tools": [
   {
    "section": "New products",
@@ -105,6 +105,18 @@
    "href": "https://piyaster11.github.io/thai-brand-trend-watch/",
    "action": "Open trend watch",
    "source": "https://github.com/piyaster11/thai-brand-trend-watch",
+   "sourceLabel": "GitHub source"
+  },
+  {
+   "section": "Marketing",
+   "sectionTh": "การตลาด",
+   "kicker": "Tool",
+   "title": "Malee HyperFrames Video Brief Builder",
+   "th": "ตัวช่วยเขียนบรีฟวิดีโอ Malee HyperFrames",
+   "desc": "Form for the graphic team (every field optional) that turns the answers into one ready-to-paste prompt for 3.Marketing-Image Gen, which renders the video locally with HyperFrames for 0 credits. Official Malee packs for Coconut Water, Fruit Juice and Canned Fruit, scene-by-scene timings, presets and EN/TH.",
+   "href": "https://piyaster11.github.io/malee-video-brief-builder/",
+   "action": "Open brief builder",
+   "source": "https://github.com/piyaster11/malee-video-brief-builder",
    "sourceLabel": "GitHub source"
   },
   {
