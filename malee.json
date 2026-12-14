@@ -120,6 +120,18 @@
    "sourceLabel": "GitHub source"
   },
   {
+   "section": "Marketing",
+   "sectionTh": "การตลาด",
+   "kicker": "Tool",
+   "title": "Malee Image Brief Builder",
+   "th": "ตัวช่วยเขียนบรีฟภาพนิ่ง Malee",
+   "desc": "Still-image version of the brief builder: the graphic team fills in what they know (every field optional) and gets one ready-to-paste prompt for 3.Marketing-Image Gen, listed image by image, with official Malee packs, 1 to 4 variations, placements from 1:1 feed to print, presets and EN/TH.",
+   "href": "https://piyaster11.github.io/malee-video-brief-builder/image.html",
+   "action": "Open image brief builder",
+   "source": "https://github.com/piyaster11/malee-video-brief-builder",
+   "sourceLabel": "GitHub source"
+  },
+  {
    "section": "Sales / Export",
    "sectionTh": "ขายและส่งออก",
    "kicker": "Dashboard",
