@@ -19,7 +19,161 @@
   "emoji": "🌐",
   "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
   "thumb": "",
-  "pushed": "2026-12-15T15:49:07Z"
+  "pushed": "2026-12-16T09:38:52Z"
+ },
+ {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-16T07:00:26Z"
+ },
+ {
+  "repo": "market-terminal",
+  "url": "https://piyaster11.github.io/market-terminal/",
+  "title": "MARKET TERMINAL",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "thumb": "",
+  "pushed": "2026-12-16T06:21:27Z"
+ },
+ {
+  "repo": "piyaster-piano",
+  "url": "https://piyaster11.github.io/piyaster-piano/",
+  "title": "Piyaster Piano — 3D Concert Piano MIDI Player",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Piyaster Piano: photoreal 3D upright piano MIDI player in the browser. Based on OpenPiano by qiao (MIT).",
+  "thumb": "",
+  "pushed": "2026-12-16T05:51:30Z"
+ },
+ {
+  "repo": "deal-hunter",
+  "url": "https://piyaster11.github.io/deal-hunter/",
+  "title": "Deal Hunter · Daily Thailand deals",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
+  "thumb": "",
+  "pushed": "2026-12-16T04:52:27Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-16T04:49:58Z"
+ },
+ {
+  "repo": "wat-arun-threejs",
+  "url": "https://piyaster11.github.io/wat-arun-threejs/",
+  "title": "Wat Arun · Temple of Dawn — real-time three.js",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Real-time procedural three.js walk-through of Wat Arun (Temple of Dawn), Bangkok at golden hour",
+  "thumb": "",
+  "pushed": "2026-12-16T01:43:14Z"
+ },
+ {
+  "repo": "thaifunds-terminal",
+  "url": "https://piyaster11.github.io/thaifunds-terminal/",
+  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
+  "thumb": "",
+  "pushed": "2026-12-16T01:17:45Z"
+ },
+ {
+  "repo": "argonath-threejs",
+  "url": "https://piyaster11.github.io/argonath-threejs/",
+  "title": "The Argonath · sail between the Pillars of the Kings (three.js fan tribute)",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Sail an elven boat between the Pillars of the Kings: a fan-made, fully procedural three.js Argonath (CC0 sky + textures, MIT code)",
+  "thumb": "",
+  "pushed": "2026-12-16T00:50:05Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-16T00:39:05Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-15T23:11:40Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-15T19:28:32Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-15T19:02:29Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-15T17:58:38Z"
+ },
+ {
+  "repo": "rivendell-threejs",
+  "url": "https://piyaster11.github.io/rivendell-threejs/",
+  "title": "Rivendell · an explorable three.js fan tribute",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Explorable fan-made Rivendell in three.js - procedural + CC0 assets. Not affiliated with the Tolkien Estate, Middle-earth Enterprises or Warner Bros.",
+  "thumb": "",
+  "pushed": "2026-12-15T17:40:41Z"
  },
  {
   "repo": "coconut-flyover-threejs",
@@ -33,83 +187,6 @@
   "pushed": "2026-12-15T15:38:01Z"
  },
  {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-15T14:04:16Z"
- },
- {
-  "repo": "wat-arun-threejs",
-  "url": "https://piyaster11.github.io/wat-arun-threejs/",
-  "title": "Wat Arun · Temple of Dawn — real-time three.js",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Real-time procedural three.js walk-through of Wat Arun (Temple of Dawn), Bangkok at golden hour",
-  "thumb": "",
-  "pushed": "2026-12-15T13:57:54Z"
- },
- {
-  "repo": "market-terminal",
-  "url": "https://piyaster11.github.io/market-terminal/",
-  "title": "MARKET TERMINAL",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
-  "thumb": "",
-  "pushed": "2026-12-15T12:35:06Z"
- },
- {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-15T07:52:41Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-15T01:49:59Z"
- },
- {
-  "repo": "thaifunds-terminal",
-  "url": "https://piyaster11.github.io/thaifunds-terminal/",
-  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
-  "thumb": "",
-  "pushed": "2026-12-15T01:17:01Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-12-15T00:46:06Z"
- },
- {
   "repo": "thailand-gas-station-site-finder",
   "url": "https://piyaster11.github.io/thailand-gas-station-site-finder/",
   "title": "Thailand Gas Station Site Finder",
@@ -119,39 +196,6 @@
   "desc": "Site-selection tool for land in Thailand suitable for a high-traffic gas/service station.",
   "thumb": "",
   "pushed": "2026-12-14T16:43:33Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-14T13:55:06Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-14T13:18:01Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-14T12:00:22Z"
  },
  {
   "repo": "malee-video-brief-builder",
