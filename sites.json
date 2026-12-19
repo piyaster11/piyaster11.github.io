@@ -11,6 +11,28 @@
   "pushed": ""
  },
  {
+  "repo": "nvda-erection-index",
+  "url": "https://piyaster11.github.io/nvda-erection-index/",
+  "title": "NVIDIA Erection Index",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
+  "thumb": "",
+  "pushed": "2026-12-19T00:56:16Z"
+ },
+ {
+  "repo": "market-terminal",
+  "url": "https://piyaster11.github.io/market-terminal/",
+  "title": "MARKET TERMINAL",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
+  "thumb": "",
+  "pushed": "2026-12-19T00:43:00Z"
+ },
+ {
   "repo": "piyaster-market-dashboard",
   "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
   "title": "Piyaster 99/99 Market Update",
@@ -19,7 +41,95 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-18T02:27:34Z"
+  "pushed": "2026-12-19T00:38:33Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-19T00:31:09Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-18T16:26:52Z"
+ },
+ {
+  "repo": "international-business-ops",
+  "url": "https://piyaster11.github.io/international-business-ops/",
+  "title": "International Business Ops — Malee Group",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-18T05:41:40Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-18T05:09:27Z"
+ },
+ {
+  "repo": "malee-commodity-watch",
+  "url": "https://piyaster11.github.io/malee-commodity-watch/",
+  "title": "Commodity &amp; Price Watch — Malee Group",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
+  "thumb": "",
+  "pushed": "2026-12-18T05:05:43Z"
+ },
+ {
+  "repo": "aicontainment",
+  "url": "https://piyaster11.github.io/aicontainment/",
+  "title": "CONTAINMENT — Is AI still in the box?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
+  "thumb": "",
+  "pushed": "2026-12-18T04:42:16Z"
+ },
+ {
+  "repo": "deal-hunter",
+  "url": "https://piyaster11.github.io/deal-hunter/",
+  "title": "Deal Hunter · Daily Thailand deals",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
+  "thumb": "",
+  "pushed": "2026-12-18T04:19:24Z"
+ },
+ {
+  "repo": "ww3watch",
+  "url": "https://piyaster11.github.io/ww3watch/",
+  "title": "MIDNIGHT HOUR — How close are we to World War III?",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-18T03:40:17Z"
  },
  {
   "repo": "malee-jordan-importers",
@@ -44,28 +154,6 @@
   "pushed": "2026-12-18T01:19:08Z"
  },
  {
-  "repo": "market-terminal",
-  "url": "https://piyaster11.github.io/market-terminal/",
-  "title": "MARKET TERMINAL",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Bloomberg-style market terminal on public data (GitHub Pages + Textual). Not investment advice.",
-  "thumb": "",
-  "pushed": "2026-12-18T01:17:38Z"
- },
- {
-  "repo": "nvda-erection-index",
-  "url": "https://piyaster11.github.io/nvda-erection-index/",
-  "title": "NVIDIA Erection Index",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "A joke Fear & Greed-style sentiment gauge for NVIDIA (NVDA) stock.",
-  "thumb": "",
-  "pushed": "2026-12-18T01:03:04Z"
- },
- {
   "repo": "thaicreditbrief",
   "url": "https://piyaster11.github.io/thaicreditbrief/",
   "title": "Thai Credit Brief · สรุปเครดิตไทย",
@@ -75,17 +163,6 @@
   "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
   "thumb": "",
   "pushed": "2026-12-18T00:47:52Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-17T22:08:16Z"
  },
  {
   "repo": "piyaster-piano",
@@ -99,17 +176,6 @@
   "pushed": "2026-12-17T16:52:02Z"
  },
  {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-17T16:47:00Z"
- },
- {
   "repo": "malee-product-showcase",
   "url": "https://piyaster11.github.io/malee-product-showcase/",
   "title": "Malee Coconut Water — Product Showcase Mockup",
@@ -119,50 +185,6 @@
   "desc": "Concept mockup: Malee Coconut Water 3D pop-art product showcase (official malee.co.th data)",
   "thumb": "",
   "pushed": "2026-12-17T10:07:02Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-17T05:41:53Z"
- },
- {
-  "repo": "aicontainment",
-  "url": "https://piyaster11.github.io/aicontainment/",
-  "title": "CONTAINMENT — Is AI still in the box?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "CONTAINMENT — Is AI still in the box? (Piyaster 99/99)",
-  "thumb": "",
-  "pushed": "2026-12-17T05:15:55Z"
- },
- {
-  "repo": "ww3watch",
-  "url": "https://piyaster11.github.io/ww3watch/",
-  "title": "MIDNIGHT HOUR — How close are we to World War III?",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-17T04:20:43Z"
- },
- {
-  "repo": "deal-hunter",
-  "url": "https://piyaster11.github.io/deal-hunter/",
-  "title": "Deal Hunter · Daily Thailand deals",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
-  "thumb": "",
-  "pushed": "2026-12-17T04:08:06Z"
  },
  {
   "repo": "wat-arun-threejs",
@@ -306,17 +328,6 @@
   "desc": "Hello Doctor! clinic website mock-up",
   "thumb": "",
   "pushed": "2026-12-09T04:36:16Z"
- },
- {
-  "repo": "malee-commodity-watch",
-  "url": "https://piyaster11.github.io/malee-commodity-watch/",
-  "title": "Commodity &amp; Price Watch — Malee Group",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
-  "thumb": "",
-  "pushed": "2026-12-03T04:32:37Z"
  },
  {
   "repo": "malee-distributor-match",
