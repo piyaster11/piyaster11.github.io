@@ -11,6 +11,94 @@
   "pushed": ""
  },
  {
+  "repo": "piyaster-market-dashboard",
+  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
+  "title": "Piyaster 99/99 Market Update",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "",
+  "thumb": "",
+  "pushed": "2026-12-21T02:36:35Z"
+ },
+ {
+  "repo": "malee-social-ideas",
+  "url": "https://piyaster11.github.io/malee-social-ideas/",
+  "title": "Malee Social Ideas",
+  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
+  "cat": "Business",
+  "emoji": "💬",
+  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
+  "thumb": "",
+  "pushed": "2026-12-21T01:32:01Z"
+ },
+ {
+  "repo": "thaifunds-terminal",
+  "url": "https://piyaster11.github.io/thaifunds-terminal/",
+  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
+  "thumb": "",
+  "pushed": "2026-12-21T01:20:58Z"
+ },
+ {
+  "repo": "thaicreditbrief",
+  "url": "https://piyaster11.github.io/thaicreditbrief/",
+  "title": "Thai Credit Brief · สรุปเครดิตไทย",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
+  "thumb": "",
+  "pushed": "2026-12-21T00:41:18Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-21T00:24:46Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-20T15:46:08Z"
+ },
+ {
+  "repo": "malee-commodity-watch",
+  "url": "https://piyaster11.github.io/malee-commodity-watch/",
+  "title": "Commodity &amp; Price Watch — Malee Group",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
+  "thumb": "",
+  "pushed": "2026-12-20T05:30:39Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-20T04:49:44Z"
+ },
+ {
   "repo": "deal-hunter",
   "url": "https://piyaster11.github.io/deal-hunter/",
   "title": "Deal Hunter · Daily Thailand deals",
@@ -19,7 +107,7 @@
   "emoji": "🌐",
   "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
   "thumb": "",
-  "pushed": "2026-12-20T02:40:06Z"
+  "pushed": "2026-12-20T04:23:01Z"
  },
  {
   "repo": "market-terminal",
@@ -33,17 +121,6 @@
   "pushed": "2026-12-20T02:39:15Z"
  },
  {
-  "repo": "piyaster-market-dashboard",
-  "url": "https://piyaster11.github.io/piyaster-market-dashboard/",
-  "title": "Piyaster 99/99 Market Update",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "",
-  "thumb": "",
-  "pushed": "2026-12-20T01:08:33Z"
- },
- {
   "repo": "thailand-fmcg-fnb-tracker",
   "url": "https://piyaster11.github.io/thailand-fmcg-fnb-tracker/",
   "title": "Thailand F&amp;B &amp; FMCG Executive Tracker — Public Intelligence Database",
@@ -55,28 +132,6 @@
   "pushed": "2026-12-20T00:52:23Z"
  },
  {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-19T23:53:21Z"
- },
- {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-19T15:33:33Z"
- },
- {
   "repo": "malee-bangkok-office-dashboard",
   "url": "https://piyaster11.github.io/malee-bangkok-office-dashboard/",
   "title": "Malee Commercial Team — Bangkok CBD Office &amp; Cost Dashboard",
@@ -86,28 +141,6 @@
   "desc": "Malee Commercial Team — Bangkok CBD Office & Cost Dashboard",
   "thumb": "",
   "pushed": "2026-12-19T14:15:34Z"
- },
- {
-  "repo": "malee-commodity-watch",
-  "url": "https://piyaster11.github.io/malee-commodity-watch/",
-  "title": "Commodity &amp; Price Watch — Malee Group",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
-  "thumb": "",
-  "pushed": "2026-12-19T05:34:51Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-19T04:59:38Z"
  },
  {
   "repo": "aicontainment",
@@ -163,28 +196,6 @@
   "desc": "Malee mock-up: map and directory of Jordan food and beverage importers and distributors (public sources, EN/TH)",
   "thumb": "",
   "pushed": "2026-12-18T02:14:14Z"
- },
- {
-  "repo": "thaifunds-terminal",
-  "url": "https://piyaster11.github.io/thaifunds-terminal/",
-  "title": "Thai Funds YTD 2026 · RMF · SSF · Thai ESG + Tax Calculator",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Funds Terminal – 2026 Thai ESG / RMF / SSF / core mutual fund performance dashboard",
-  "thumb": "",
-  "pushed": "2026-12-18T01:19:08Z"
- },
- {
-  "repo": "thaicreditbrief",
-  "url": "https://piyaster11.github.io/thaicreditbrief/",
-  "title": "Thai Credit Brief · สรุปเครดิตไทย",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Thai Credit Brief: Grok Bot routine results for Thai corporate credit (public data, training)",
-  "thumb": "",
-  "pushed": "2026-12-18T00:47:52Z"
  },
  {
   "repo": "piyaster-piano",
@@ -273,17 +284,6 @@
   "desc": "Malee HyperFrames Video Brief Builder: form to prompt for 3.Marketing-Image Gen",
   "thumb": "",
   "pushed": "2026-12-14T03:10:08Z"
- },
- {
-  "repo": "malee-social-ideas",
-  "url": "https://piyaster11.github.io/malee-social-ideas/",
-  "title": "Malee Social Ideas",
-  "th": "ไอเดียโพสต์โซเชียล มาลี (ฉบับร่าง)",
-  "cat": "Business",
-  "emoji": "💬",
-  "desc": "Thai and English draft content planning, with F&B and coconut trends and competitor social tracking",
-  "thumb": "",
-  "pushed": "2026-12-14T01:35:28Z"
  },
  {
   "repo": "malee-fruit-juice-designmd",
