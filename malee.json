@@ -1,6 +1,6 @@
 {
  "note": "Personal work list for malee.html. Add a verified public https page under tools, or a Grok Bot name under bots. Do not add in-app links, unverified bot websites, or private upload URLs.",
- "updated": "14 Dec 2026",
+ "updated": "24 Dec 2026",
  "tools": [
   {
    "section": "New products",
@@ -149,10 +149,23 @@
    "kicker": "Dashboard",
    "title": "International Business Ops",
    "th": "งานธุรกิจต่างประเทศ",
-   "desc": "One dashboard with a tab for each country: Romania, Kazakhstan, Jordan, Turkey and Thailand. Maps and directories of food importers and distributors, with websites, business emails and named contacts where public. The Thailand tab shows Malee's domestic strategy, contacts and coconut water collection centers (ล้ง). English and Thai. Built for Malee.",
+   "desc": "One dashboard for 17 export markets. Asia-Pacific: China, Japan, South Korea, Vietnam, Indonesia. Oceania & North America: Australia, New Zealand, USA, Canada. Europe: Romania, Turkey, UK, Spain, Italy. Middle East & CIS: Kazakhstan, Jordan, Saudi Arabia. Maps and directories of food importers and distributors, Distributor Match, Request Country, FDA and regulatory watch-outs, EN/TH toggle, and local-language email drafts. Built for Malee.",
    "href": "https://piyaster11.github.io/international-business-ops/",
    "action": "Open International Business Ops",
    "source": "https://github.com/piyaster11/international-business-ops",
+   "sourceLabel": "GitHub source"
+  },
+  {
+   "section": "Domestic & Supply",
+   "sectionTh": "ในประเทศและซัพพลาย",
+   "kicker": "Dashboard",
+   "title": "Thailand Domestic & Coconut Supply",
+   "th": "กลยุทธ์ในประเทศและล้งมะพร้าว",
+   "desc": "Malee domestic strategy, public contacts, and 17 coconut water collection centers (ล้ง) with an interactive map. FDA watch-outs, 51 public sources, EN/TH toggle, and password protection.",
+   "access": "Password protected",
+   "href": "https://piyaster11.github.io/malee-thailand-domestic/",
+   "action": "Open domestic dashboard",
+   "source": "https://github.com/piyaster11/malee-thailand-domestic",
    "sourceLabel": "GitHub source"
   },
   {
