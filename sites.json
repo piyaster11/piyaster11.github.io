@@ -19,7 +19,73 @@
   "emoji": "🌐",
   "desc": "",
   "thumb": "",
-  "pushed": "2026-12-25T02:17:51Z"
+  "pushed": "2026-12-26T01:39:56Z"
+ },
+ {
+  "repo": "piyaster-flix",
+  "url": "https://piyaster11.github.io/piyaster-flix/",
+  "title": "Piyaster Flix",
+  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
+  "cat": "Fun",
+  "emoji": "⚽",
+  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
+  "thumb": "thumbs/piyaster-flix.jpg",
+  "pushed": "2026-12-26T01:13:10Z"
+ },
+ {
+  "repo": "cn-number-speaker",
+  "url": "https://piyaster11.github.io/cn-number-speaker/",
+  "title": "Chinese Number Speaker 中文数字",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Tap a number to hear it spoken in Mandarin Chinese",
+  "thumb": "",
+  "pushed": "2026-12-26T00:35:33Z"
+ },
+ {
+  "repo": "thailand-pm25-watch",
+  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
+  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
+  "thumb": "",
+  "pushed": "2026-12-25T17:19:11Z"
+ },
+ {
+  "repo": "malee-commodity-watch",
+  "url": "https://piyaster11.github.io/malee-commodity-watch/",
+  "title": "Commodity &amp; Price Watch — Malee Group",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
+  "thumb": "",
+  "pushed": "2026-12-25T06:43:09Z"
+ },
+ {
+  "repo": "thaicreditradar",
+  "url": "https://piyaster11.github.io/thaicreditradar/",
+  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
+  "thumb": "",
+  "pushed": "2026-12-25T05:49:38Z"
+ },
+ {
+  "repo": "deal-hunter",
+  "url": "https://piyaster11.github.io/deal-hunter/",
+  "title": "Deal Hunter · Daily Thailand deals",
+  "th": "",
+  "cat": "Other",
+  "emoji": "🌐",
+  "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
+  "thumb": "",
+  "pushed": "2026-12-25T03:54:01Z"
  },
  {
   "repo": "thailand-fmcg-fnb-tracker",
@@ -31,17 +97,6 @@
   "desc": "Thailand F&B & FMCG Executive & Recruiting Tracker",
   "thumb": "",
   "pushed": "2026-12-25T01:37:45Z"
- },
- {
-  "repo": "piyaster-flix",
-  "url": "https://piyaster11.github.io/piyaster-flix/",
-  "title": "Piyaster Flix",
-  "th": "ไฮไลต์กีฬา เกม เพลง ญี่ปุ่น หนังสือ คูปอง มีม",
-  "cat": "Fun",
-  "emoji": "⚽",
-  "desc": "Free official sports, gaming & music videos, Japanese phrases, books, daily deals and memes, Netflix style",
-  "thumb": "thumbs/piyaster-flix.jpg",
-  "pushed": "2026-12-25T01:21:12Z"
  },
  {
   "repo": "thaifunds-terminal",
@@ -66,39 +121,6 @@
   "pushed": "2026-12-25T00:39:23Z"
  },
  {
-  "repo": "thailand-pm25-watch",
-  "url": "https://piyaster11.github.io/thailand-pm25-watch/",
-  "title": "Thailand PM2.5 Watch · Where the smoke comes from · ฝุ่นมาจากไหน",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Where Thailand's PM2.5 smoke comes from: NASA fire hotspots by province, land type and country, with PM2.5, wind, cameras and cited evidence (EN/TH)",
-  "thumb": "",
-  "pushed": "2026-12-24T17:24:46Z"
- },
- {
-  "repo": "malee-commodity-watch",
-  "url": "https://piyaster11.github.io/malee-commodity-watch/",
-  "title": "Commodity &amp; Price Watch — Malee Group",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Malee Commodity & Price Watch: sugar, packaging, coconut, fruit and THB prices vs margin target (public sources, sample figures labelled)",
-  "thumb": "",
-  "pushed": "2026-12-24T06:34:50Z"
- },
- {
-  "repo": "thaicreditradar",
-  "url": "https://piyaster11.github.io/thaicreditradar/",
-  "title": "Credit Radar · Thailand's Early-Warning Dashboard · แดชบอร์ดเตือนภัยสินเชื่อ",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Google Trends dashboard for Thai corporate credit analysts (TH/EN). Unofficial, for training.",
-  "thumb": "",
-  "pushed": "2026-12-24T05:55:43Z"
- },
- {
   "repo": "international-business-ops",
   "url": "https://piyaster11.github.io/international-business-ops/",
   "title": "International Business Ops — Malee Group",
@@ -108,17 +130,6 @@
   "desc": "",
   "thumb": "",
   "pushed": "2026-12-24T04:07:24Z"
- },
- {
-  "repo": "deal-hunter",
-  "url": "https://piyaster11.github.io/deal-hunter/",
-  "title": "Deal Hunter · Daily Thailand deals",
-  "th": "",
-  "cat": "Other",
-  "emoji": "🌐",
-  "desc": "Deal Hunter: daily Thailand deal dashboard (PS5, Apple Watch, Club 21, trading cards, Loft, government auctions)",
-  "thumb": "",
-  "pushed": "2026-12-24T04:04:20Z"
  },
  {
   "repo": "malee-thailand-domestic",
